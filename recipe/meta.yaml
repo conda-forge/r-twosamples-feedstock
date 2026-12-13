@@ -3,7 +3,7 @@
 
 package:
   name: r-twosamples
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c2560ffb7d7f70a03bf1d402c17238f812a23e3562002105eaf62f1dc4317526
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
